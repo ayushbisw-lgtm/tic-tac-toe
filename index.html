@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@700&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="wrapper">
+       <div class="container">
+           <button class="button-option"></button>
+           <button class="button-option"></button>
+           <button class="button-option"></button>
+           <button class="button-option"></button>
+           <button class="button-option"></button>
+           <button class="button-option"></button>
+           <button class="button-option"></button>
+           <button class="button-option"></button>
+           <button class="button-option"></button>
+       </div>
+       <button id="restart">Restart</button>
+   </div>
+
+   <div class="popup hide">
+       <p id="message">Sample Message</p>
+       <button id="new-game">New Game</button>
+       <div class="rating-container">
+           <h1>Rating</h1>
+           <div class="rating">
+               <input type="radio" name="rating" id="rating-5" value="5" />
+               <label for="rating-5">★</label>
+               <input type="radio" name="rating" id="rating-4" value="4" />
+               <label for="rating-4">★</label>
+               <input type="radio" name="rating" id="rating-3" value="3" />
+               <label for="rating-3">★</label>
+               <input type="radio" name="rating" id="rating-2" value="2" />
+               <label for="rating-2">★</label>
+               <input type="radio" name="rating" id="rating-1" value="1" />
+               <label for="rating-1">★</label>
+           </div>
+       </div>
+   </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+     </body>
+</html>
